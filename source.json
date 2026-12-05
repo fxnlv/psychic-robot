@@ -1,0 +1,22 @@
+{
+  "name": "My Local",
+  "identifier": "fxnlv.ideal-octo-parakeet",
+  "apps": [
+    {
+      "name": "Unity Gallery",
+      "bundleIdentifier": "app.celery2320.parsnip828",
+      "developerName": "zyun",
+      "subtitle": "Unity Gallery",
+      "iconURL": "",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-05",
+          "localizedDescription": "First build",
+          "downloadURL": "https://raw.githubusercontent.com/fxnlv/ideal-octo-parakeet/main/UnityGallery.ipa",
+          "size": 26344076
+        }
+      ]
+    }
+  ]
+}
